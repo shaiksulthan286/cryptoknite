@@ -1,15 +1,9 @@
 import math
 
-# -------------------------------
-# Check if 'a' is valid
-# -------------------------------
 def is_valid_key(a):
     return math.gcd(a, 26) == 1
 
 
-# -------------------------------
-# Modular Inverse using Python built-in
-# -------------------------------
 def mod_inverse(a, m):
     try:
         return pow(a, -1, m)
@@ -17,10 +11,6 @@ def mod_inverse(a, m):
         return None
 
 
-# -------------------------------
-# Affine Encryption
-# E(x) = (a*x + b) mod 26
-# -------------------------------
 def affine_encrypt(plain_text, a, b):
     if not is_valid_key(a):
         return "Invalid key! 'a' must be coprime with 26."
@@ -40,10 +30,6 @@ def affine_encrypt(plain_text, a, b):
     return result
 
 
-# -------------------------------
-# Affine Decryption
-# D(x) = a^-1 * (x - b) mod 26
-# -------------------------------
 def affine_decrypt(cipher_text, a, b):
     if not is_valid_key(a):
         return "Invalid key! 'a' must be coprime with 26."
@@ -67,13 +53,13 @@ def affine_decrypt(cipher_text, a, b):
     return result
 
 
-# -------------------------------
-# Main Program
-# -------------------------------
 if __name__ == "__main__":
     print("===== Affine Cipher Tool =====")
 
     choice = input("Choose (E)ncrypt or (D)ecrypt: ").strip().upper()
+    if choice not in ["E", "D"]:
+        print("Invalid choice! Please enter E or D.")
+        exit()
     text = input("Enter your message: ")
 
     try:
