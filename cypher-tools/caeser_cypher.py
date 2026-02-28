@@ -28,6 +28,7 @@ if __name__ == "__main__":
     except ValueError:
         print("Keys must be integers! between 0 and 25.")
         exit()
+
     if choice == "E":
         encrypted = caesar_encrypt(text, shift_value)
         print("\nEncrypted Text:", encrypted)

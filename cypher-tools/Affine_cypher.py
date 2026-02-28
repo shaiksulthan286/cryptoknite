@@ -69,6 +69,7 @@ if __name__ == "__main__":
         print("Keys must be integers!")
         exit()
 
+
     if choice == "E":
         result = affine_encrypt(text, a, b)
         print("\nEncrypted Text:", result)
