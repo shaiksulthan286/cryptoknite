@@ -94,7 +94,7 @@ if __name__ == "__main__":
         exit()
     text = input("Enter your message: ")
     try:
-        key = input("Enter shift value string: ")
+        key = input("Enter key string: ")
     except ValueError:
         print("Keys must be a string.")
         exit()
