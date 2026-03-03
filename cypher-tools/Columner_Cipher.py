@@ -58,7 +58,7 @@ def columnar_decrypt(cipher, key):
 
 
 if __name__ == "__main__":
-    print("===== Play Fair Cipher Tool =====")
+    print("===== Columner Cipher Tool =====")
     choice = input("Choose (E)ncrypt or (D)ecrypt: ").strip().upper()
     if choice not in ["E", "D"]:
         print("Invalid choice! Please enter E or D.")
