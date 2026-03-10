@@ -69,6 +69,7 @@ def decrypt(ciphertext, key1, key2):
 
     return plaintext
 
+
 if __name__ == "__main__":
     print("===== Four-Square Cipher Tool =====")
     choice = input("Choose (E)ncrypt or (D)ecrypt: ").strip().upper()
