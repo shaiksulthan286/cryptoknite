@@ -7,7 +7,7 @@ key = b"8bytekey"
 cipher = DES.new(key, DES.MODE_CBC)
 
 if __name__ == "__main__":
-    print("===== Play Fair Cipher Tool =====")
+    print("===== DES Tool =====")
     choice = input("Choose (E)ncrypt or (D)ecrypt: ").strip().upper()
     if choice not in ["E", "D"]:
         print("Invalid choice! Please enter E or D.")
